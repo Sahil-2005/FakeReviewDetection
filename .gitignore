@@ -1,0 +1,78 @@
+# =========================
+# Node.js / Frontend
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+build/
+.cache/
+.next/
+out/
+coverage/
+*.log
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# =========================
+# Backend / Python
+# =========================
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Dependency files
+pip-log.txt
+pip-delete-this-directory.txt
+
+# =========================
+# Machine Learning / Data
+# =========================
+ml/__pycache__/
+ml/artifacts/
+ml/venv/
+ml/*.pkl
+ml/*.joblib
+ml/*.h5
+ml/*.ckpt
+ml/*.pt
+ml/*.pth
+ml/*.npy
+ml/*.npz
+ml/*.csv
+ml/*.tsv
+ml/*.json
+ml/*.log
+
+# Common ML experiment dirs
+checkpoints/
+experiments/
+runs/
+logs/
+saved_models/
+
+# =========================
+# IDEs and Editors
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
