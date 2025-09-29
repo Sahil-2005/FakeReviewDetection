@@ -77,6 +77,10 @@
 // }
 
 
+
+
+
+
 import React from "react";
 
 export default function ReviewResult({ result }) {
@@ -84,7 +88,7 @@ export default function ReviewResult({ result }) {
 
   if (result.error) {
     return (
-      <div className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-6 border-l-4 shadow-[0_0_20px_rgba(239,68,68,0.3)] border-red-500">
+      <div className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-xl p-6 border-l-4 shadow-[0_0_20px_rgba(239,68,68,0.3)]">
         <div className="flex items-center space-x-3">
           <span className="text-2xl">⚠️</span>
           <div>
@@ -97,7 +101,12 @@ export default function ReviewResult({ result }) {
   }
 
   const fakeProb = typeof result.probability === "number" ? (result.probability * 100).toFixed(1) : "N/A";
-  const isFake = result.prediction === "FAKE";
+  // const isFake = result?.verdict?.toLowerCase().includes("fake");
+  const isFake = result.prediction == 'Fake';
+
+  console.log(isFake);
+
+
   const confidence = Number.parseFloat(fakeProb);
 
   return (
@@ -219,3 +228,8 @@ export default function ReviewResult({ result }) {
     </div>
   );
 }
+
+
+
+
+
